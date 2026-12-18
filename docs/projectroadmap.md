@@ -545,7 +545,7 @@
 ### Medium Priority
 - [ ] **Onboarding Tutorial**: First-time user guide
 - [x] **Empty States**: Friendly messages when no data
-- [ ] **Form Validation**: Better error messages
+- [x] **Form Validation**: Better error messages
 - [ ] **Mobile Polish**: Touch interaction improvements
 
 ### Low Priority
@@ -626,6 +626,7 @@
 |---------|------|---------|
 | 1.0 | Dec 1, 2025 | Initial roadmap created with all phases |
 | 1.1 | Dec 1, 2025 | Updated to reflect Supabase migration from Firebase |
+| 1.2 | Dec 10, 2025 | Enhanced form validation & Toast system |
 
 ---
 
